@@ -1,0 +1,10 @@
+# No external dependencies required
+# The application uses only Python standard library modules:
+# - tkinter (included with Python)
+# - os
+# - pathlib
+# - re
+# - datetime
+
+# If you want to create an executable (.exe) file, you can use:
+# pyinstaller>=5.0
